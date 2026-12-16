@@ -1,0 +1,268 @@
+import matplotlib.pyplot as plt
+import numpy as np
+import pandas as pd
+import seaborn as sns
+import streamlit as st
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.metrics import (
+    accuracy_score,
+    classification_report,
+    confusion_matrix,
+    f1_score,
+)
+from sklearn.model_selection import train_test_split
+from sklearn.preprocessing import LabelEncoder
+from sklearn.tree import DecisionTreeClassifier, plot_tree
+from xgboost import XGBClassifier, plot_importance
+
+# =========================================================
+# 1. KONFIGURASI HALAMAN & STYLE
+# =========================================================
+st.set_page_config(
+    page_title="Dashboard Klasifikasi EDAmame | DT, RF, XGBoost",
+    layout="wide",
+)
+
+plt.style.use("seaborn-v0_8-whitegrid")
+LABELS_ORDER = ["Kurang Nyaman", "Nyaman", "Sangat Nyaman"]
+
+
+def map_comfort_3_classes(val):
+  if val <= 2:
+    return "Kurang Nyaman"
+  elif val == 3:
+    return "Nyaman"
+  else:
+    return "Sangat Nyaman"
+
+
+# =========================================================
+# 2. FUNGSI TRAINING 3 MODEL KLASIFIKASI (CACHE)
+# =========================================================
+@st.cache_resource
+def train_classification_models(csv_path="Kuisioner EDAmame_Clean.csv"):
+  df_mapped = pd.read_csv(csv_path)
+
+  column_mapping = {
+      df_mapped.columns[0]: "Timestamp",
+      df_mapped.columns[1]: "Apakah anda bersedia mengisi kuisioner ini?",
+      df_mapped.columns[2]: "Nama Lengkap",
+      df_mapped.columns[3]: "NPM /NIM /NIP",
+      df_mapped.columns[4]: "fakultas",
+      df_mapped.columns[6]: "Nomer Whatsapp",
+      df_mapped.columns[7]: "frekuensi_minggu",
+      df_mapped.columns[8]: "tingkat_kenyamanan",  # Target Y
+      df_mapped.columns[9]: "durasi_jam",
+      df_mapped.columns[10]: "pengeluaran_rp",
+      df_mapped.columns[11]: "repeat_visit",
+      df_mapped.columns[12]: "variasi_kafe",
+      df_mapped.columns[13]: "area_nugas",
+      df_mapped.columns[14]: "waktu_favorit",
+      df_mapped.columns[15]: "jumlah_perangkat",
+      df_mapped.columns[16]: "produktivitas",
+      df_mapped.columns[17]: "persen_tugas_selesai",
+      df_mapped.columns[18]: "gangguan_kebisingan",
+      df_mapped.columns[19]: "kendala_wifi_stopkontak",
+      df_mapped.columns[20]: "jumlah_teman",
+      df_mapped.columns[21]: "jumlah_pesanan",
+  }
+  df_mapped = df_mapped.rename(columns=column_mapping)
+
+  y = df_mapped["tingkat_kenyamanan"]
+
+  fitur_ekslusi = [
+      "Timestamp",
+      "Apakah anda bersedia mengisi kuisioner ini?",
+      "Nama Lengkap",
+      "NPM /NIM /NIP",
+      "Nomer Whatsapp",
+      "tingkat_kenyamanan",
+  ]
+  fitur_kolom = [col for col in df_mapped.columns if col not in fitur_ekslusi]
+
+  X_mapped = df_mapped[fitur_kolom]
+  X_encoded = pd.get_dummies(X_mapped, drop_first=True)
+
+  le = LabelEncoder()
+  y_encoded = le.fit_transform(y)
+
+  X_train, X_test, y_train, y_test = train_test_split(
+      X_encoded,
+      y_encoded,
+      test_size=0.2,
+      random_state=42,
+      stratify=y_encoded,
+  )
+
+  y_train_mapped = np.array([map_comfort_3_classes(val) for val in y_train])
+  y_test_mapped = np.array([map_comfort_3_classes(val) for val in y_test])
+
+  # 1. Decision Tree Classifier
+  dt_clf = DecisionTreeClassifier(random_state=42)
+  dt_clf.fit(X_train, y_train_mapped)
+  pred_dt = dt_clf.predict(X_test)
+
+  # 2. Random Forest Classifier
+  rf_clf = RandomForestClassifier(random_state=42)
+  rf_clf.fit(X_train, y_train_mapped)
+  pred_rf = rf_clf.predict(X_test)
+
+  # 3. XGBoost Classifier
+  xgb_clf = XGBClassifier(
+      n_estimators=100,
+      max_depth=4,
+      learning_rate=0.1,
+      subsample=0.8,
+      colsample_bytree=0.8,
+      objective="multi:softprob",
+      num_class=len(le.classes_),
+      eval_metric="mlogloss",
+      random_state=42,
+  )
+  xgb_clf.fit(X_train, y_train)
+  pred_xgb_raw = xgb_clf.predict(X_test)
+  pred_xgb = np.array([map_comfort_3_classes(val) for val in pred_xgb_raw])
+
+  return {
+      "X_encoded": X_encoded,
+      "le": le,
+      "y_test_3": y_test_mapped,
+      "dt": {"model": dt_clf, "pred": pred_dt},
+      "rf": {"model": rf_clf, "pred": pred_rf},
+      "xgb": {"model": xgb_clf, "pred": pred_xgb},
+  }
+
+
+# =========================================================
+# 3. HEADER & EVALUASI 3 METODE KLASIFIKASI
+# =========================================================
+st.title("Klasifikasi Tingkat Kenyamanan Ruang Kerja Kedai Kopi")
+st.caption(
+    "Perbandingan Decision Tree, Random Forest, dan XGBoost (Kelompok EDAmame)"
+)
+
+try:
+  bundle = train_classification_models("Kuisioner EDAmame_Clean.csv")
+except FileNotFoundError:
+  st.error(
+      "File `Kuisioner EDAmame_Clean.csv` tidak ditemukan. Pastikan file berada"
+      " satu folder dengan aplikasi Streamlit ini."
+  )
+  st.stop()
+
+y_test_3 = bundle["y_test_3"]
+X_encoded = bundle["X_encoded"]
+le = bundle["le"]
+
+st.subheader("Ringkasan Performa 3 Metode")
+summary_rows = []
+model_meta = [
+    ("Decision Tree", "dt", "Blues"),
+    ("Random Forest", "rf", "Greens"),
+    ("XGBoost", "xgb", "YlOrBr"),
+]
+
+for label_name, key, _ in model_meta:
+  y_pred = bundle[key]["pred"]
+  summary_rows.append({
+      "Model": label_name,
+      "Akurasi": round(accuracy_score(y_test_3, y_pred), 4),
+      "Macro F1-Score": round(
+          f1_score(y_test_3, y_pred, average="macro", zero_division=0), 4
+      ),
+  })
+
+st.dataframe(pd.DataFrame(summary_rows), use_container_width=True)
+
+st.divider()
+
+pilih_model_label = st.selectbox(
+    "Pilih Detail Model untuk Ditampilkan",
+    ["Decision Tree", "Random Forest", "XGBoost"],
+)
+key_map = {"Decision Tree": "dt", "Random Forest": "rf", "XGBoost": "xgb"}
+cmap_map = {
+    "Decision Tree": "Blues",
+    "Random Forest": "Greens",
+    "XGBoost": "YlOrBr",
+}
+
+active_key = key_map[pilih_model_label]
+active_pred = bundle[active_key]["pred"]
+active_model = bundle[active_key]["model"]
+
+m_col1, m_col2 = st.columns(2)
+m_col1.metric(
+    "Akurasi Model", f"{accuracy_score(y_test_3, active_pred) * 100:.2f}%"
+)
+m_col2.metric(
+    "Macro F1-Score",
+    f"{f1_score(y_test_3, active_pred, average='macro', zero_division=0):.4f}",
+)
+
+vis_col1, vis_col2 = st.columns(2)
+with vis_col1:
+  cm = confusion_matrix(y_test_3, active_pred, labels=LABELS_ORDER)
+  fig_cm, ax_cm = plt.subplots(figsize=(5.5, 4.5))
+  sns.heatmap(
+      cm,
+      annot=True,
+      fmt="d",
+      cmap=cmap_map[pilih_model_label],
+      xticklabels=LABELS_ORDER,
+      yticklabels=LABELS_ORDER,
+      ax=ax_cm,
+  )
+  ax_cm.set_title(f"{pilih_model_label} Confusion Matrix")
+  ax_cm.set_xlabel("Predicted Label")
+  ax_cm.set_ylabel("True Label")
+  plt.tight_layout()
+  st.pyplot(fig_cm)
+
+with vis_col2:
+  st.write("**Classification Report**")
+  rep_dict = classification_report(
+      y_test_3,
+      active_pred,
+      labels=LABELS_ORDER,
+      output_dict=True,
+      zero_division=0,
+  )
+  st.dataframe(
+      pd.DataFrame(rep_dict).transpose().round(3), use_container_width=True
+  )
+
+if pilih_model_label == "XGBoost":
+  st.markdown("### Top 10 Feature Importance (XGBoost)")
+  fig_imp, ax_imp = plt.subplots(figsize=(8, 4.5))
+  plot_importance(active_model, max_num_features=10, ax=ax_imp)
+  ax_imp.set_title("Top 10 Feature Importance - XGBoost", fontweight="bold")
+  plt.tight_layout()
+  st.pyplot(fig_imp)
+
+if pilih_model_label == "Random Forest":
+  st.markdown(
+      "### Visualisasi Salah Satu Pohon di Random Forest (Estimator ke-100,"
+      " Max Depth 2)"
+  )
+  n_est = len(active_model.estimators_)
+  est_idx = 99 if n_est > 99 else n_est - 1
+  fig_tree, ax_tree = plt.subplots(figsize=(20, 10))
+  plot_tree(
+      active_model.estimators_[est_idx],
+      max_depth=2,
+      feature_names=list(X_encoded.columns),
+      class_names=[f"Kenyamanan {x}" for x in le.classes_],
+      filled=True,
+      rounded=True,
+      fontsize=10,
+      ax=ax_tree,
+  )
+  ax_tree.set_title(
+      f"Random Forest Estimator #{est_idx + 1} (Max Depth = 2)",
+      fontweight="bold",
+  )
+  plt.tight_layout()
+  st.pyplot(fig_tree)
+
+  
