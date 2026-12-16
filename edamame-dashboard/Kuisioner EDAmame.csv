@@ -1,0 +1,167 @@
+Timestamp,Apakah anda bersedia mengisi kuisioner ini? ,Nama Lengkap,NPM /NIM /NIP,Fakultas,"Prodi/Jurusan
+ex: Sains Data","Nomer Whatsapp
+ex : 087712340987","Dalam satu minggu, berapa kali Anda mengunjungi kedai kopi untuk mengerjakan tugas atau bekerja? 
+Berupa angka  
+Contoh : 3",Bagaimana tingkat kenyamanan Anda saat mengerjakan tugas di coffee shop?,"Dalam satu kunjungan, rata-rata berapa jam Anda menggunakan kedai kopi sebagai tempat bekerja atau belajar?
+Berupa angka
+Contoh : 3","Berapa rata-rata uang yang Anda keluarkan (dalam Rupiah) saat membeli makanan atau minuman ketika mengerjakan tugas di coffee shop?
+Contoh: 100000",Seberapa sering Anda mendatangi kedai kopi yang sama secara berulang (repeat visit) khusus untuk nugas karena sudah merasa cocok dengan suasananya? ,"Berapa jumlah kedai kopi berbeda yang pernah Anda kunjungi khusus untuk nugas dalam 1 bulan terakhir?
+Berupa angka
+Contoh : 8",Lingkungan area nugas mana yang lebih Anda sukai di dalam kedai kopi?,Kapan waktu favorit Anda untuk mulai bekerja/nugas di kedai kopi?,"Berapa jumlah perangkat elektronik (seperti laptop, smartphone, tablet, earphone wireless) yang Anda bawa saat nugas di kedai kopi?
+Berupa angka
+Contoh : 3",Seberapa sering Anda merasa produktivitas belajar/bekerja Anda meningkat saat berada di kedai kopi dibandingkan di kamar/rumah?,"Berapa persen (%) dari target tugas Anda yang rata-rata berhasil diselesaikan dalam satu sesi nugas di kedai kopi?
+Contoh: 80",Seberapa sering Anda merasa terganggu oleh kebisingan pengunjung lain yang sekadar nongkrong saat Anda sedang fokus nugas?,Seberapa sering Anda mengalami kendala koneksi Wi-Fi yang lambat atau stop kontak yang penuh saat berniat untuk nugas?,"Berapa jumlah rekan kerja/teman yang biasanya Anda ajak saat ingin bekerja atau berdiskusi di kedai kopi?
+Berupa angka
+Contoh : 7","Berapa rata-rata jumlah pesanan (pcs) anda saat work from cafe? 
+Berupa angka
+Contoh : 2"
+02/09/2026 11:17:18,Bersedia,Mazidhatun ni'mah,25041010026,Ilmu Sosial dan Politik,Administrasi publik,085974046650,1,4,2,20.000,Jarang,3,Indoor,Malam Hari,2,Kadang-kadang,50,Kadang-kadang,Sering,3,2
+02/09/2026 11:35:39,Bersedia,Martina Meilany Lasmaria Siburian,25083010116,Ilmu Komputer,Sains Data,081262345115,1,4,4,50000,Kadang-kadang,1,Indoor,Siang hari,2,Sering,60,Kadang-kadang,Kadang-kadang,2,2
+02/09/2026 11:38:48,Bersedia,Zakia,183251020,Teknik dan Sains,Biologi,089652473307,2,5,7,20000,Sering,1,Indoor,Malam Hari,2,Sangat sering,70,Kadang-kadang,Sangat sering,6,1
+02/09/2026 11:39:09,Bersedia,Muhammad Za'im Nabil,25083010022,Ilmu Komputer,Sains Data,082324113146,2,4,5,20000,Kadang-kadang,3,Indoor,Malam Hari,3,Kadang-kadang,70,Kadang-kadang,Kadang-kadang,4,1
+02/09/2026 11:40:09,Bersedia,Almas Rizky ,25083010137,Ilmu Komputer,Sains Data,085525150607,0,4,5,30000,Sering,0,Indoor,Sore hari,3,Jarang,75,Kadang-kadang,Sering,6,2
+02/09/2026 11:44:27,Bersedia,Readini,25083010145,Ilmu Komputer,Sains Data,089699749088,5,4,3,35000,Kadang-kadang,3,Indoor,Sore hari,3,Jarang,50,Kadang-kadang,Sering,2,2
+02/09/2026 11:53:49,Bersedia,Ayu Nadya Dwi Safira,25012010213,Ekonomi dan Bisnis,Manajemen,089668051344,5,5,7,50000,Sangat sering,3,Indoor,Sore hari,2,Sering,80,Sangat sering,Kadang-kadang,5,5
+02/09/2026 12:06:13,Bersedia,Aqillah Rahmah Sakinah ,626107096060,Ilmu Sosial dan Politik,Ilmu Informasi dan Perpustakaan ,085742440554,1,4,3,50000,Kadang-kadang,2,Indoor,Malam Hari,2,Sering,80,Jarang,Kadang-kadang,2,2
+02/09/2026 12:08:21,Bersedia,Alfi Nur Laili Nadhiro ,05020125034,Hukum,Hukum Keluarga Islam ,08131145759,3,4,3,20000,Sering,4,Indoor,Malam Hari,2,Kadang-kadang,75,Sangat sering,Sering,2,4
+02/09/2026 13:00:24,Bersedia,Zaviera Trihapsari Gunawan,25081010153,Ilmu Komputer,Informatika ,0895342031163,3,5,3,25000,Sangat sering,3,Workspace,Sore hari,2,Sering,75,Kadang-kadang,Sering,0,1
+02/09/2026 13:49:33,Bersedia,Afrina Nurul huda,250413600790,Ekonomi dan Bisnis,Manajemen,081357321717,2,4,5,50.000,Kadang-kadang,0,Workspace,Malam Hari,2,Jarang,60,Tidak pernah,Jarang,4,3
+02/09/2026 15:50:07,Bersedia,Az Zahra Ananda Putri,25041010151,Ilmu Sosial dan Politik,Administrasi Publik,089520824130,1,2,1,25000,Kadang-kadang,2,Indoor,Siang hari,2,Jarang,40,Kadang-kadang,Jarang,3,2
+02/09/2026 16:03:10,Bersedia,Vahrel Febrian Maulana,25083010061,Ilmu Komputer,Sains Data,081938903768,3,4,5,15000,Kadang-kadang,6,Indoor,Siang hari,2,Sering,70,Jarang,Sering,5,2
+02/09/2026 20:15:43,Bersedia,Jehan Aulia Zafirah ,05020125062,Hukum,Hukum keluarga Islam ,087861661873,2,3,5,20000,Kadang-kadang,2,Outdoor,Siang hari,2,Kadang-kadang,75,Sering,Kadang-kadang,5,2
+03/09/2026 9:02:31,Bersedia,Saktio Nur Najwan,25083010048,Ilmu Komputer,Sains Data,087878269851,1,3,3,25000,Jarang,4,Indoor,Pagi hari,3,Jarang,33,Kadang-kadang,Kadang-kadang,3,2
+03/09/2026 9:11:01,Bersedia,Calista Donna 'Aaqilah ,25082010133,Ilmu Komputer,Sistem Informasi ,081246700978,2,4,3,30000,Sering,5,Workspace,Malam Hari,2,Kadang-kadang,80,Sering,Sering,3,2
+03/09/2026 9:21:04,Bersedia,Alya Aziza Khairunnisa,25083010069,Ilmu Komputer,Sains Data,082332659260,2,3,3,25000,Sering,3,Indoor,Malam Hari,2,Jarang,50,Sangat sering,Sering,5,2
+03/09/2026 9:33:45,Bersedia,Muhammad Iqbal Hafidz,25083010047,Ilmu Komputer,Sains Data,081216611363,3,4,3,30000,Kadang-kadang,3,Indoor,Sore hari,3,Sangat sering,85,Kadang-kadang,Kadang-kadang,4,1
+03/09/2026 9:56:32,Bersedia,Tsabitah Cintya Effendy,25011010215,Ekonomi dan Bisnis,Ekonomi Pembangunan,085784545456,1,3,6,40.000,Kadang-kadang,2,Indoor,Sore hari,3,Kadang-kadang,60,Sering,Kadang-kadang,5,2
+03/09/2026 10:01:32,Bersedia,Ketut adhityawarman ,25083010029,Ilmu Komputer,Sains Data,087866710813,2,5,2,20000,Kadang-kadang,4,Outdoor,Sore hari,3,Sering,60,Sangat sering,Kadang-kadang,4,1
+03/09/2026 10:06:10,Bersedia,Naysila Nur Rohmah ,25012010485,Ekonomi dan Bisnis,Manajemen ,085719303926,1,3,2,25000,Kadang-kadang,1,Outdoor,Sore hari,2,Kadang-kadang,70,Sering,Sering,3,1
+03/09/2026 10:06:17,Bersedia,Ferinda Meycha Rizma,25042010011,Ilmu Sosial dan Politik,Administrasi Bisnis,085785925459,5,5,10,30000,Sering,4,Indoor,Malam Hari,2,Sering,90,Sering,Jarang,2,4
+03/09/2026 10:21:23,Bersedia,Aulia Marta Dwi Krisnani,25083010135,Ilmu Komputer,Sains Data,085785162805,3,4,5,25000,Sering,3,Indoor,Malam Hari,2,Kadang-kadang,70,Jarang,Sering,5,1
+03/09/2026 11:12:15,Bersedia,Septia Eka Putri Rahmadani ,26011010162,Ekonomi dan Bisnis,Ekonomi Pembangunan ,085385865718,2,3,5,50.000,Kadang-kadang,2,Indoor,Sore hari,2,Kadang-kadang,80,Kadang-kadang,Kadang-kadang,3,2
+03/09/2026 13:16:48,Bersedia,AKMAL PUTRA LAKSANA ,24081010342,Ilmu Komputer,Informatika ,083132364896,2,3,3,7000,Sangat sering,1,Outdoor,Siang hari,2,Sering,70,Sering,Kadang-kadang,8,1
+03/09/2026 14:54:34,Bersedia,Lutfia Isnaini Nadhirin ,26011010154,Ekonomi dan Bisnis,Ekonomi Pembangunan ,087786083716,2,3,3,30.000,Kadang-kadang,5,Indoor,Malam Hari,2,Kadang-kadang,50,Sangat sering,Sangat sering,3,2
+03/09/2026 19:14:42,Bersedia,Naifathira Zalfa,25083010108,Ilmu Komputer,Sains Data,0895400709680,1,4,2,30000,Jarang,1,Workspace,Pagi hari,2,Jarang,70,Sering,Sering,1,1
+03/09/2026 19:20:41,Bersedia,Aisyah Meilani ,26083010085,Ilmu Komputer,Sains Data ,081334270121,3,5,5,10000,Sering,2,Indoor,Malam Hari,3,Sering,70,Kadang-kadang,Jarang,4,1
+04/09/2026 8:40:03,Bersedia,Amirah 'Izah,20250410073,Kedokteran,Kedokteran,081325343669,1,4,2,20.000,Kadang-kadang,2,Workspace,Siang hari,3,Sering,50,Kadang-kadang,Kadang-kadang,4,2
+04/09/2026 8:40:56,Bersedia,Dini Veazkia ,25012010099,Ekonomi dan Bisnis,Manajemen ,081357196046,1,4,3,22000,Sering,2,Indoor,Sore hari,2,Sering,75,Kadang-kadang,Sering,0,1
+04/09/2026 8:45:04,Bersedia,Jovani Ramadhania Kanedi,5052251009,Teknik dan Sains,Sains Data,088803101194,2,3,4,60000,Sering,3,Indoor,Siang hari,3,Kadang-kadang,100,Jarang,Kadang-kadang,3,2
+04/09/2026 8:56:17,Bersedia,Ni Azda Enger Tikta,7725046,Ekonomi dan Bisnis,Akuntansi,085791338846,1,5,8,30000,Sangat sering,3,Indoor,Sore hari,3,Sering,95,Jarang,Kadang-kadang,2,2
+04/09/2026 10:07:56,Bersedia,Awaliyah Dian Safitri,252310101089,Pertanian,Pertanian,087760886984,3,4,4,50.000,Sering,4,Indoor,Sore hari,3,Sering,80,Kadang-kadang,Kadang-kadang,5,2
+04/09/2026 12:26:54,Bersedia,Laras Prarastiwi Abi Siswanto,27834125094,Kedokteran,Kedokteran ,081532520070,5,5,6,100000,Sering,8,Workspace,Malam Hari,4,Sering,75,Kadang-kadang,Jarang,3,4
+04/09/2026 12:31:07,Bersedia,Alsya Naurah Qstikhomalia,20251011010355,Hukum,Hukum,087789677664,6,5,5,150.000,Sangat sering,5,Workspace,Sore hari,2,Sangat sering,100,Kadang-kadang,Kadang-kadang,2,2
+04/09/2026 16:23:29,Bersedia,Bilqis Alicia Luna Shafira ,25047010042,Ilmu Sosial dan Politik,Bahasa inggris untuk komunikasi bisnis dan profesional ,089620691633,5,4,5,50.000,Sering,2,Workspace,Sore hari,2,Sering,80,Sering,Sering,10,3
+07/09/2026 9:53:59,Bersedia,Siti Anitasyah Rekza Fisabilillah ,25082010244,Ilmu Komputer,Sistem Informasi ,081574271725,4,5,6,50000,Sangat sering,4,Indoor,Sore hari,2,Sering,90,Kadang-kadang,Kadang-kadang,8,2
+07/09/2026 10:01:57,Bersedia,Steven Pratama ,25071010040,Hukum,Ilmu Hukum,087751078174,1,5,3,50000,Jarang,3,Indoor,Sore hari,2,Kadang-kadang,60,Jarang,Kadang-kadang,4,2
+07/09/2026 10:06:42,Bersedia,Abu Abdillah Afifi,25071010026,Hukum,Hukum,085136805511,4,5,4,150.000,Sering,12,Outdoor,Sore hari,3,Sering,85,Jarang,Sering,7,3
+07/09/2026 10:09:30,Bersedia,Yesyurun Alexander Ricardo Simanjuntak ,25071010012,Hukum,Hukum,081910525685,5,5,3,50000,Sering,7,Workspace,Malam Hari,4,Sangat sering,100,Sangat sering,Sering,3,2
+07/09/2026 10:14:46,Bersedia,Arnaldo Given Tedjasukmana,25081010056,Ilmu Komputer,Informatika,081291877500,3,4,5,25000,Sering,3,Outdoor,Malam Hari,3,Sering,100,Kadang-kadang,Kadang-kadang,3,2
+07/09/2026 10:28:46,Bersedia,Salsabila Alsafah ,25082010076,Ilmu Komputer,Sistem Informasi ,082113873302,3,4,3,50000,Kadang-kadang,11,Outdoor,Malam Hari,2,Sering,70,Kadang-kadang,Jarang,3,2
+07/09/2026 10:49:59,Bersedia,Sayyidah Shinta,25071010217,Hukum,Hukum,081222996637,1,5,2,50000,Sering,3,Indoor,Malam Hari,3,Sering,50,Kadang-kadang,Kadang-kadang,1,2
+07/09/2026 12:11:58,Bersedia,Aqilla Tsabitha Valentina Hartono,25071010001,Hukum,Hukum,082333859199,2,4,4,70000,Sangat sering,10,Indoor,Sore hari,2,Sering,80,Kadang-kadang,Kadang-kadang,3,2
+07/09/2026 16:25:57,Bersedia,Nuron Reynanda Dwiyanti ,25032010133,Teknik dan Sains,Teknik Industri ,085859441357,3,3,3,10000,Kadang-kadang,8,Indoor,Malam Hari,3,Kadang-kadang,80,Kadang-kadang,Kadang-kadang,7,2
+07/09/2026 17:23:11,Bersedia,Mellyana Indira Safarah ,25011010060,Ekonomi dan Bisnis,Ekonomi Pembangunan ,081235191591,1,2,4,70.000,Sangat sering,15,Indoor,Malam Hari,3,Kadang-kadang,50,Sangat sering,Sering,2,3
+07/09/2026 17:23:20,Bersedia,PUTRI CANTIKO ,24071010352,Hukum,Hukum,085123786545,3,2,2,25000,Sering,2,Workspace,Malam Hari,3,Sering,70,Sering,Sering,4,3
+07/09/2026 17:25:41,Bersedia,Putri Mertha Malina ,251101030044,Ekonomi dan Bisnis,Manajemen Pendidikan ,081132222442,8,5,4,38000,Sering,4,Workspace,Malam Hari,2,Kadang-kadang,75,Kadang-kadang,Kadang-kadang,6,2
+07/09/2026 17:30:07,Bersedia,Reva Amelia Pratiwi,25046010022,Ilmu Sosial dan Politik,Linguistik Indonesia,085607534338,0,2,2,50000,Jarang,0,Indoor,Malam Hari,3,Jarang,50,Sangat sering,Sangat sering,5,2
+07/09/2026 17:31:55,Bersedia,Nabella Dewi Puspita Sari,25024010031,Pertanian,Agribisnis,081559661693,2,4,5,50.000,Kadang-kadang,3,Indoor,Sore hari,2,Sering,70,Kadang-kadang,Kadang-kadang,5,3
+07/09/2026 17:47:01,Bersedia,Fahreza Aisyah,25041184259,Ilmu Sosial dan Politik,Ilmu komunikasi,085732789353,1,3,6,50.000,Jarang,3,Indoor,Pagi hari,2,Jarang,65,Sering,Kadang-kadang,3,2
+07/09/2026 18:04:42,Bersedia,sherly dafaviolita yuandika,250612600405,Kedokteran,Kesehatan Masyarakat,085817496306,1,4,5,30.000,Kadang-kadang,3,Outdoor,Malam Hari,3,Kadang-kadang,98,Kadang-kadang,Kadang-kadang,2,2
+07/09/2026 18:10:02,Bersedia,Atika Zafira Alzena,250609006,Teknik dan Sains,Sistem Informasi,081335318761,4,4,3,50000,Kadang-kadang,4,Indoor,Sore hari,3,Sering,75,Jarang,Jarang,2,2
+07/09/2026 18:19:16,Bersedia,Caca,3022510035,Teknik dan Sains,Sistem Informasi,089686911633,3,5,3,25000,Kadang-kadang,5,Indoor,Malam Hari,2,Kadang-kadang,85,Kadang-kadang,Kadang-kadang,5,2
+07/09/2026 18:28:44,Bersedia,Zahrah Syafira Ramadhani ,24013010238,Ekonomi dan Bisnis,Akuntansi ,089612723780,1,3,6,30.000,Jarang,3,Indoor,Siang hari,4,Kadang-kadang,70,Sangat sering,Kadang-kadang,9,1
+07/09/2026 20:18:51,Bersedia,Dinar Rizkya Vrintyan ,11020225042,Kedokteran,Gizi,082143270870,1,3,3,20.000,Kadang-kadang,2,Indoor,Malam Hari,3,Sering,80,Sering,Kadang-kadang,2,2
+07/09/2026 20:49:16,Bersedia,Jasmine,255211012,Ekonomi dan Bisnis,Menejement Bisnis Syariah,082231105858,2,5,47,200000,Sering,8,Indoor,Siang hari,8,Sering,70,Kadang-kadang,Sangat sering,7,7
+07/09/2026 23:04:25,Bersedia,Muazzam Azki Amani,25083010140,Ilmu Komputer,Sains Data,082245486998,3,4,4,30000,Kadang-kadang,10,Indoor,Malam Hari,2,Kadang-kadang,50,Jarang,Kadang-kadang,4,2
+08/09/2026 7:05:40,Bersedia,Nailla Melyano Inanda,25041010111,Ilmu Sosial dan Politik,Administrasi Publik,089655482778,1,3,5,50000,Jarang,3,Indoor,Malam Hari,2,Jarang,60,Kadang-kadang,Jarang,4,3
+08/09/2026 7:41:09,Bersedia,Siti Nur Aliyah Febrianti Lapatji ,26035010171,Teknik dan Sains,Teknik Sipil ,081287838771,3,3,2,50.000,Sering,5,Outdoor,Malam Hari,2,Kadang-kadang,75,Kadang-kadang,Kadang-kadang,5,2
+08/09/2026 8:31:29,Bersedia,Bima Aditama Wibowo Putro,18225040,Teknik dan Sains,Sistem dan Teknologi Informasi,081246847500,3,4,6,50000,Sering,4,Indoor,Malam Hari,5,Kadang-kadang,100,Jarang,Kadang-kadang,3,2
+08/09/2026 9:07:38,Bersedia,Cheisya Ramadhina Ibrahim ,25052010020,Arsitektur dan Desain,Desain Komunikasi Visual,089682606404,1,4,5,50000,Sering,3,Indoor,Siang hari,2,Sering,50,Sering,Sering,6,2
+08/09/2026 9:22:22,Bersedia,Kirani Felita June,25040674142,Ilmu Sosial dan Politik,Ilmu Administrasi Negara,082121215776,0,5,4,45000,Kadang-kadang,3,Indoor,Malam Hari,3,Sering,70,Sering,Sering,3,3
+08/09/2026 10:53:35,Bersedia,Aghnia Rohmatul Aulia,25040674147,Ilmu Sosial dan Politik,Administrasi Publik,089512085238,1,4,3,20000,Kadang-kadang,4,Indoor,Siang hari,2,Kadang-kadang,30,Sering,Kadang-kadang,5,2
+08/09/2026 11:18:38,Bersedia,Siti Daimatul Faizati,25011010231,Ekonomi dan Bisnis,Ekonomi Pembangunan,081234876844,2,4,4,80000,Kadang-kadang,3,Indoor,Malam Hari,2,Kadang-kadang,70,Kadang-kadang,Jarang,3,3
+08/09/2026 11:20:36,Bersedia,Fauzia Sasta Adytama ,25083010124,Ilmu Komputer,Sains Data,081946361708,2,4,3,20000,Kadang-kadang,7,Indoor,Sore hari,3,Kadang-kadang,70,Sering,Sering,9,1
+08/09/2026 11:24:11,Bersedia,abi kharimil ,25083010038,Ilmu Komputer,Sains Data,083825505850,4,4,6,25000,Sering,3,Indoor,Sore hari,3,Sering,80,Kadang-kadang,Jarang,2,2
+08/09/2026 11:31:32,Bersedia,M. Rizky Mubarrok ,25083010036,Ilmu Komputer,Sains Data,089510012186,3,4,5,11000,Sangat sering,1,Indoor,Siang hari,5,Sangat sering,70,Kadang-kadang,Sering,3,2
+08/09/2026 12:09:03,Bersedia,Chinlika Hana Anawa,5052261030,Teknik dan Sains,Sains Data,082144487897,0,3,0,0,Kadang-kadang,0,Workspace,Malam Hari,3,Sering,75,Kadang-kadang,Kadang-kadang,2,0
+08/09/2026 12:56:46,Bersedia,Muhammad Faiz Ramadwisya,25083010126,Ilmu Komputer,Sains Data,085150685098,4,5,6,20000,Sering,5,Workspace,Malam Hari,3,Sangat sering,90,Jarang,Kadang-kadang,2,2
+08/09/2026 13:09:34,Bersedia,Vahrel Febrian M,25083010061,Ilmu Komputer,Sains Data,081938903768,2,4,4,15000,Kadang-kadang,6,Outdoor,Siang hari,2,Sering,70,Jarang,Kadang-kadang,3,2
+08/09/2026 15:43:02,Bersedia,Adrian Alfarisi Maulana,25083010122,Ilmu Komputer,Sains Data,085607278148,2,4,5,18000,Sangat sering,1,Workspace,Sore hari,3,Sangat sering,85,Jarang,Jarang,3,2
+08/09/2026 16:12:20,Bersedia,AHMAD DUDE HAIDAR MALIK,26024010016,Pertanian,Agribisnis,085804755254,4,2,3,10000,Sering,3,Outdoor,Malam Hari,2,Kadang-kadang,70,Jarang,Sering,4,1
+08/09/2026 16:47:37,Bersedia,Nida Alya ,5005241031,Teknik dan Sains,Biologi ,081775435440,0,2,5,50000,Sering,2,Workspace,Malam Hari,3,Kadang-kadang,70,Sangat sering,Sangat sering,3,2
+08/09/2026 19:11:41,Bersedia,Reza Cantika Putri,25083010106,Ilmu Komputer,Sains Data,083845063178,5,5,12,22000,Sangat sering,7,Outdoor,Sore hari,3,Sering,75,Sering,Kadang-kadang,3,1
+08/09/2026 19:48:45,Bersedia,Auliya Rohadatul 'Aisy,04020125034,Ilmu Sosial dan Politik,Komunikasi dan Penyiaran IsIam,082264662780,1,2,3,50000,Jarang,2,Indoor,Siang hari,3,Kadang-kadang,80,Kadang-kadang,Sering,3,1
+08/09/2026 20:23:42,Bersedia,Qurrota A'yun ,05020425093,Hukum,Hukum Tata Negara ,081288214613,1,3,3,15000,Kadang-kadang,2,Indoor,Malam Hari,2,Kadang-kadang,50,Sering,Jarang,4,1
+08/09/2026 20:48:48,Bersedia,Bunga Shafa Kireina ,25083010071,Ilmu Komputer,Sains Data ,085745285140,2,5,5,50000,Kadang-kadang,5,Indoor,Malam Hari,3,Kadang-kadang,100,Kadang-kadang,Kadang-kadang,3,3
+08/09/2026 22:07:56,Bersedia,vindi rahmah,08040425203,Ekonomi dan Bisnis,Ekonomi,082313313279,5,5,15,100,Sangat sering,2,Indoor,Sore hari,2,Kadang-kadang,75,Kadang-kadang,Kadang-kadang,2,2
+08/09/2026 22:26:47,Bersedia,Mitasya Nur Risqiana ,25041010174,Ilmu Sosial dan Politik,Administrasi Publik ,081938809099,4,4,6,50000,Sering,3,Indoor,Malam Hari,2,Kadang-kadang,65,Kadang-kadang,Sering,5,2
+09/09/2026 7:17:32,Bersedia,Zalva Zahiyah Putri,25024010146,Pertanian,Agribisnis,08970792070,1,3,4,30000,Kadang-kadang,3,Indoor,Siang hari,3,Kadang-kadang,60,Sangat sering,Sangat sering,8,2
+09/09/2026 7:20:17,Bersedia,Putri Aprillia,25011010202,Ekonomi dan Bisnis,Ekonomi Pembangunan ,085842796504,2,3,5,30000,Kadang-kadang,3,Outdoor,Sore hari,2,Kadang-kadang,60,Sangat sering,Sering,4,2
+09/09/2026 7:34:28,Bersedia,lituhayu nirbitha aku ,25024010175,Pertanian,Agribisnis ,082140861101,2,5,5,20.000,Sering,4,Indoor,Sore hari,2,Kadang-kadang,70,Kadang-kadang,Sering,5,1
+09/09/2026 8:09:49,Bersedia,Izelda Sepniacha Putri Pramudya,25024010143,Pertanian,Agribisnis,08961713201,2,3,3,20.000,Kadang-kadang,4,Indoor,Malam Hari,3,Kadang-kadang,60,Sering,Sering,5,2
+09/09/2026 9:00:15,Bersedia,Nathania,5030251119,Arsitektur dan Desain,Desain Komunikasi Visual,085785743437,2,4,3,80000,Sering,2,Workspace,Siang hari,4,Sering,70,Kadang-kadang,Sering,2,2
+09/09/2026 9:41:46,Bersedia,Selva Tri Martadinata ,25083010008,Ilmu Komputer,Sains Data,085706036932,0,3,5,45000,Jarang,0,Indoor,Sore hari,2,Kadang-kadang,70,Sering,Kadang-kadang,6,2
+09/09/2026 9:44:52,Bersedia,Fenny zulia Agustin ,25083010010,Ilmu Komputer,Sains Data,085856859870,2,2,2,40.000,Jarang,2,Indoor,Malam Hari,3,Jarang,10,Sangat sering,Sering,5,2
+09/09/2026 9:49:27,Bersedia,Atikah Laila Fitri Syakirah,25083010079,Ilmu Komputer,Sains Data,082141627456,1,3,3,10000,Kadang-kadang,3,Indoor,Malam Hari,2,Kadang-kadang,60,Sangat sering,Sangat sering,3,1
+09/09/2026 11:32:02,Bersedia,Salsabila Arum Candrarini,20250410004,Kedokteran,Kedokteran,083129301162,4,5,3,30000,Kadang-kadang,3,Indoor,Malam Hari,3,Kadang-kadang,80,Sering,Kadang-kadang,3,3
+09/09/2026 11:37:24,Bersedia,amarona bilqisti,24052010049,Arsitektur dan Desain,dkv,082143868192,5,3,6,50000,Sering,7,Indoor,Sore hari,3,Sering,100,Kadang-kadang,Kadang-kadang,4,3
+09/09/2026 11:37:53,Bersedia,Arin Septiani Rahmady,24052010016,Arsitektur dan Desain,DKV,087772164282,3,3,6,50000,Sangat sering,4,Workspace,Sore hari,3,Sering,80,Sering,Sering,4,2
+09/09/2026 11:48:33,Bersedia,Fiona Valencia Setiyo Budi,26052010089,Arsitektur dan Desain,Dkv,081554432004,5,4,6,50000,Sangat sering,1,Indoor,Sore hari,1,Sangat sering,70,Sering,Sering,10,1
+09/09/2026 11:48:55,Bersedia,Muhammad Adib Maulana ,26052010137,Arsitektur dan Desain,dkv ,081913054671,4,4,4,15000,Sering,6,Indoor,Sore hari,3,Sering,75,Sering,Kadang-kadang,8,4
+09/09/2026 11:49:09,Bersedia,Abyan Fajrul Hakam,26052010100,Arsitektur dan Desain,DKV,0881036438740,4,4,6,15000,Sering,3,Indoor,Sore hari,2,Sering,75,Kadang-kadang,Jarang,10,1
+09/09/2026 11:49:11,Bersedia,Syech Ilham Sultan Fahrezi,26052010115,Arsitektur dan Desain,DKV,085232069027,7,5,12,20000,Sering,5,Outdoor,Sore hari,3,Sering,70,Kadang-kadang,Sering,8,2
+09/09/2026 11:58:43,Bersedia,Safira Wahyu Rosiana,25083010026,Ilmu Komputer,Sains Data,085606595708,3,3,3,15000,Sering,3,Indoor,Malam Hari,3,Jarang,70,Sangat sering,Sangat sering,3,1
+09/09/2026 12:00:47,Bersedia,Falya Riswanti Awalia ,23031010111,Teknik dan Sains,Teknik Kimia,0881026237891,3,4,5,20000,Sering,3,Indoor,Sore hari,2,Sering,70,Jarang,Sering,4,2
+09/09/2026 12:01:19,Bersedia,Afidah,23031010127,Teknik dan Sains,Teknik Kimia,081215435756,4,4,5,20000,Sangat sering,2,Outdoor,Malam Hari,3,Sangat sering,70,Jarang,Kadang-kadang,2,1
+09/09/2026 12:04:41,Bersedia,Aura Kirana Dewanti,26035010104,Teknik dan Sains,Teknik Sipil,085791155022,3,5,6,25000,Sering,3,Indoor,Sore hari,1,Sering,80,Kadang-kadang,Kadang-kadang,5,2
+09/09/2026 12:04:46,Bersedia,Maya Dwi Aryanti,26035010112,Teknik dan Sains,Teknik Sipil,0895320815905,3,5,6,25000,Sering,3,Indoor,Sore hari,1,Kadang-kadang,75,Jarang,Sering,5,2
+09/09/2026 12:05:47,Bersedia,Muhammad Akbar Setiyoko,26035010148,Teknik dan Sains,Teknik Sipil,081225905936,10,5,5,15000,Sering,6,Indoor,Malam Hari,2,Kadang-kadang,90,Sering,Sering,5,1
+09/09/2026 12:08:18,Bersedia,Arina Rochmatika,25083010149,Ilmu Komputer,Sains Data,085600284801,3,5,5,35000,Sering,4,Indoor,Malam Hari,2,Sering,75,Sering,Sering,7,2
+09/09/2026 12:09:35,Bersedia,keysha azzahra,25083010105,Ilmu Komputer,Sains Data,085156572288,2,5,4,30000,Sangat sering,4,Workspace,Malam Hari,2,Sangat sering,70,Kadang-kadang,Kadang-kadang,4,2
+09/09/2026 12:11:27,Bersedia,Dyah Ayu Halimatul Jannah ,25083010094,Ilmu Komputer,Sains Data ,083115895122,2,4,3,50000,Kadang-kadang,3,Indoor,Pagi hari,2,Kadang-kadang,50,Kadang-kadang,Kadang-kadang,2,2
+09/09/2026 12:14:30,Bersedia,Naufal Faiz Nuruddin,26024010012,Pertanian,Agribisnis,085743436897,4,3,5,15000,Kadang-kadang,3,Indoor,Malam Hari,1,Jarang,50,Sering,Sering,2,2
+09/09/2026 12:28:44,Bersedia,Abdillah Khoiri Yusron Al-faizi,26024010037,Pertanian,agribisnis,089530383774,5,5,5,20000,Sangat sering,3,Indoor,Malam Hari,2,Sering,70,Sering,Sangat sering,10,1
+09/09/2026 12:30:57,Bersedia,Talitha Zuhratul Amaliyyah,25083010020,Ilmu Komputer,Sains Data,085168679047,2,4,6,30000,Kadang-kadang,9,Indoor,Sore hari,4,Kadang-kadang,85,Kadang-kadang,Jarang,3,1
+09/09/2026 12:39:04,Bersedia,Elok Nadinda Sari,25083010006,Ilmu Komputer,Sains Data,085171654066,3,4,4,20.000,Kadang-kadang,4,Indoor,Malam Hari,3,Sering,70,Tidak pernah,Kadang-kadang,1,1
+09/09/2026 13:05:09,Bersedia,Aditya Agung Nugroho,25082010046,Ilmu Komputer,Sistem Informasi,087862481038,2,5,6,35000,Kadang-kadang,2,Workspace,Pagi hari,2,Sangat sering,70,Jarang,Kadang-kadang,1,1
+09/09/2026 13:23:43,Bersedia,RADITYA YUDHA PAMUNGKAS,25083010143,Ilmu Komputer,Sains data,085824035619,1,3,0,5000,Kadang-kadang,17,Outdoor,Malam Hari,2,Jarang,100,Tidak pernah,Kadang-kadang,1,1
+09/09/2026 13:28:18,Bersedia,Yunaistiansah,25024010019,Pertanian,Agribisnis,089699750965,2,4,6,70000,Sangat sering,5,Indoor,Siang hari,2,Sangat sering,85,Jarang,Sering,2,2
+09/09/2026 13:59:35,Bersedia,Muhammad Adam Hidayatulloh,25034010085,Teknik dan Sains,Teknik Lingkungan ,081333385127,2,4,3,20000,Kadang-kadang,4,Indoor,Sore hari,2,Sering,70,Sering,Sangat sering,5,1
+09/09/2026 14:07:58,Bersedia,Bunga Artika Harianda ,25083010100,Ilmu Komputer,Sains Data ,085882623376,0,2,2,25000,Jarang,2,Indoor,Siang hari,2,Jarang,50,Sangat sering,Sangat sering,2,2
+09/09/2026 15:36:32,Bersedia,Renjiro Daffarel Harsan ,25083010033,Ilmu Komputer,Sains Data,0882009406066,2,4,3,35000,Sering,7,Indoor,Sore hari,3,Kadang-kadang,70,Kadang-kadang,Jarang,4,2
+09/09/2026 16:45:37,Bersedia,MARSYA DWI M.M,26091010026,Kedokteran,Kedokteran,085784123509,0,1,2,20.000,Tidak pernah,0,Indoor,Sore hari,1,Tidak pernah,80,Sangat sering,Tidak pernah,1,2
+09/09/2026 17:05:10,Bersedia,Sayyidah Afifatuz Zahro ,25083010004,Ilmu Komputer,Sains Data ,085648463670,0,4,3,20000,Jarang,2,Outdoor,Malam Hari,3,Jarang,80,Kadang-kadang,Sering,4,2
+09/09/2026 17:14:38,Bersedia,Sarah Nabilah Tsaqif,25083010093,Ilmu Komputer,Sains Data,085732884903,2,5,5,40000,Sering,4,Indoor,Malam Hari,2,Sering,90,Kadang-kadang,Kadang-kadang,2,2
+09/09/2026 17:39:21,Bersedia,Naura Ayu,131251191,Hukum,Ilmu Hukum,087851774249,1,3,5,100000,Sering,3,Indoor,Malam Hari,2,Kadang-kadang,85,Kadang-kadang,Sangat sering,5,2
+09/09/2026 19:18:45,Bersedia,Rafinda Mutiara Nurfitriati,25083010012,Ilmu Komputer,Sains Data,081235258050,1,3,3,30.000,Jarang,4,Indoor,Sore hari,3,Kadang-kadang,50,Kadang-kadang,Kadang-kadang,3,1
+09/09/2026 19:35:42,Bersedia,Rasyad Abdullah Mulyanur Lukman ,25071010088,Hukum,Hukum,085815265733,2,2,5,35,Jarang,5,Indoor,Malam Hari,3,Kadang-kadang,70,Sering,Sering,6,1
+09/09/2026 19:36:12,Bersedia,Maharani Bilqis Fadhilah Wahid,25083010027,Ilmu Komputer,Sains Data,085850873115,0,5,3,50000,Sering,0,Indoor,Malam Hari,2,Sering,90,Tidak pernah,Kadang-kadang,5,2
+09/09/2026 19:37:08,Bersedia,RIZKY DWI CAHYO RAMADHAN,25071010269,Hukum,HUKUM,0895351470420,1,4,5,25000,Kadang-kadang,0,Indoor,Siang hari,3,Kadang-kadang,65,Kadang-kadang,Jarang,8,2
+09/09/2026 19:50:11,Bersedia,agneza syalsabilla kurniadesty,250710101113,Hukum,ilmu hukum,0895341744389,0,1,0,0,Tidak pernah,0,Outdoor,Malam Hari,0,Tidak pernah,0,Tidak pernah,Tidak pernah,0,0
+09/09/2026 20:11:07,Bersedia,IIN NAFISAH,251510701053,Pertanian,Proteksi Tanaman,081249066410,2,4,5,20000,Kadang-kadang,5,Outdoor,Malam Hari,2,Sering,75,Kadang-kadang,Sering,3,2
+09/09/2026 20:20:10,Bersedia,Rosiana Zulfa Maulida,251710101060,Pertanian,Teknologi Hasil Pertanian,085785295736,3,5,5,15.000,Kadang-kadang,3,Indoor,Malam Hari,2,Sering,80,Jarang,Jarang,3,1
+09/09/2026 20:24:10,Bersedia,NATASYA SUDIBYO,250910202054,Ilmu Sosial dan Politik,Administrasi Bisnis,082458096743,1,3,4,25000,Jarang,2,Indoor,Malam Hari,2,Jarang,80,Kadang-kadang,Sering,4,2
+09/09/2026 20:29:19,Bersedia,Naysila Gea Renata ,25041184027,Ilmu Sosial dan Politik,Ilmu Komunikasi ,085608054569,1,4,3,25000,Kadang-kadang,3,Indoor,Malam Hari,2,Sering,70,Sangat sering,Sering,2,2
+09/09/2026 20:34:03,Bersedia,Gea Ayudyah Nilamsari,250710101056,Hukum,Ilmu Hukum,081517923618,2,4,3,35.000,Kadang-kadang,3,Indoor,Malam Hari,2,Kadang-kadang,45,Sering,Kadang-kadang,3,2
+10/09/2026 6:11:15,Bersedia,Ariel Fardian Aysel,255150401111022,Ilmu Komputer,Sistem Informasi,087754074307,1,3,4,25000,Kadang-kadang,4,Workspace,Malam Hari,2,Sering,75,Kadang-kadang,Sering,3,1
+10/09/2026 7:40:13,Bersedia,Nasyida Aulia Dafina Putri,25120664375,Ilmu Sosial dan Politik,Psikologi,08113482288,2,3,2,50000,Kadang-kadang,2,Indoor,Siang hari,3,Sering,60,Sering,Sering,1,2
+10/09/2026 8:26:02,Bersedia,Aghisna Misbah A,112251029,Kedokteran,Kebidanan,082143722830,0,2,0,0,Tidak pernah,0,Indoor,Malam Hari,2,Tidak pernah,40,Tidak pernah,Tidak pernah,0,0
+10/09/2026 8:38:38,Bersedia,Nesa Laudya Rosyidah ,112251044,Kedokteran,Kebidanan ,085608756337,0,1,0,10.000,Tidak pernah,2,Outdoor,Sore hari,3,Jarang,40,Sering,Kadang-kadang,1,1
+10/09/2026 8:43:45,Bersedia,Priska Aurel Nadira,112251025,Kedokteran,Kebidanan,0895336475554,1,3,3,70000,Jarang,4,Indoor,Malam Hari,3,Jarang,50,Sering,Kadang-kadang,4,2
+10/09/2026 8:49:19,Bersedia,Arensa Maulidya Mufidah ,112251034,Kedokteran,Kebidanan ,081231431307,1,3,2,300.000,Kadang-kadang,2,Indoor,Sore hari,3,Kadang-kadang,75,Sangat sering,Sangat sering,0,2
+10/09/2026 9:06:20,Bersedia,Yanfa Syafira Azzahra ,112251050,Kedokteran,Kebidanan,085640562930,0,4,3,60000,Kadang-kadang,3,Workspace,Malam Hari,4,Sering,85,Sering,Kadang-kadang,4,2
+10/09/2026 9:07:02,Bersedia,Riski Alfi Nurzahroh ,112251047,Kedokteran,Kebidanan,081456189137,1,4,3,100.000,Jarang,2,Indoor,Sore hari,2,Jarang,85,Jarang,Tidak pernah,4,2
+10/09/2026 9:20:32,Bersedia,Hapsari Nur Syamsiddah,251510501123,Pertanian,Agroteknologi,085888574509,2,4,4,25000,Kadang-kadang,5,Workspace,Malam Hari,3,Kadang-kadang,70,Sangat sering,Sering,6,2
+12/09/2026 13:12:04,Bersedia,Dian Mayliana ,27824425057,Kedokteran,Kebidanan,088991323722,1,5,3,30000,Sering,2,Indoor,Malam Hari,2,Jarang,100,Jarang,Jarang,4,2
+12/09/2026 13:16:32,Bersedia,MARTA,27824425014,Kedokteran,kebidanan,085816991557,1,3,3,25000,Kadang-kadang,1,Indoor,Malam Hari,1,Kadang-kadang,12,Kadang-kadang,Kadang-kadang,6,2
+12/09/2026 13:20:37,Bersedia,MAHARANI ANDHIKA ,27824425058,Kedokteran,Kebidanan ,085177420300,3,4,4,250.000,Sering,10,Indoor,Malam Hari,3,Kadang-kadang,80,Kadang-kadang,Kadang-kadang,5,3
+12/09/2026 15:22:13,Bersedia,Nayla Izzatina ,25052010035,Arsitektur dan Desain,Dkv,087765767493,2,3,3,50000,Kadang-kadang,2,Indoor,Malam Hari,2,Kadang-kadang,50,Jarang,Kadang-kadang,2,2
+15/09/2026 8:40:52,Bersedia,Arya Ariesto Putra Iwanda,25024010033,Pertanian,Agribisnis,089612750647,1,1,2,15000,Tidak pernah,1,Indoor,Siang hari,1,Tidak pernah,60,Sering,Sangat sering,3,1
+15/09/2026 8:45:14,Bersedia,Maulana Putra Fayzal,25024010014,Pertanian,Agribisnis,08961678545,1,5,1,20000,Kadang-kadang,2,Outdoor,Malam Hari,4,Kadang-kadang,80,Kadang-kadang,Kadang-kadang,4,2
+15/09/2026 8:45:47,Bersedia,Kayyisah Aulia Azka,26052010112,Arsitektur dan Desain,DKV,085198307644,2,4,10,100.000,Sering,6,Indoor,Sore hari,2,Sangat sering,85,Jarang,Jarang,10,2
+15/09/2026 8:46:39,Bersedia,Hanna Hillary Angelicia Pasaribu,26052010117,Arsitektur dan Desain,DKV,082177317867,2,5,12,80000,Kadang-kadang,4,Indoor,Siang hari,3,Sering,85,Kadang-kadang,Jarang,2,2
+15/09/2026 9:17:25,Bersedia,Josephine Marshanne ,25053010020,Arsitektur dan Desain,Desain Interior ,081914740855,2,4,5,60.000,Sering,5,Indoor,Malam Hari,2,Jarang,50,Kadang-kadang,Kadang-kadang,11,1
+15/09/2026 10:03:42,Bersedia,Salwa Aqilla Rizky Ramadhani ,25052010027,Arsitektur dan Desain,DKV ,085177941667,2,4,5,100000,Sering,6,Indoor,Sore hari,2,Kadang-kadang,60,Jarang,Sering,4,2
+15/09/2026 10:11:27,Bersedia,Dinda Ainuzzahra,201002010082,Arsitektur dan Desain,DKV,081335752174,5,5,6,200000,Sangat sering,3,Indoor,Malam Hari,2,Sering,50,Kadang-kadang,Sering,6,3
+15/09/2026 10:17:00,Bersedia,Kalea Nasywa Agatha Andriono,25052010102,Arsitektur dan Desain,DKV,089671436604,1,3,2,30000,Kadang-kadang,5,Indoor,Malam Hari,2,Jarang,10,Sangat sering,Sering,6,2
+15/09/2026 11:30:38,Bersedia,Muhammad Abhista Rajaswa ,25024010005,Pertanian,Agribisnis,087762621163,3,4,3,20000,Kadang-kadang,3,Indoor,Siang hari,3,Kadang-kadang,70,Sering,Sering,5,2
